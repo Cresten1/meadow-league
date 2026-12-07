@@ -1,3 +1,17 @@
+// Meadow League — the handover program for an original 5-a-side
+// soccer game: Amber Foxes against Teal Herons, two minutes on a
+// marked pitch with nets, ball physics, passing, charged shooting
+// and stamina. The game itself lives in game/ as plain static
+// files — index.html plus ES modules under game/src/, one job per
+// file — and it plays offline in a desktop browser with no network
+// request and no audio files.
+// This program's behaviour is the kit starter's, kept as provided:
+// it copies game/ and screenshots/ into the output directory and
+// writes dossier.json there with the vendored make.fun library,
+// so the judge receives the entry exactly as it was handed in.
+// This heading is the entry maker's own note; the working code
+// below it is the kit's, unchanged.
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and

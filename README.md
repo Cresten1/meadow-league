@@ -1,5 +1,11 @@
 # Meadow League
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Cresten1/meadow-league/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Cresten1/meadow-league/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Entered in make.fun's [Make the best soccer game](https://make.fun/bounty/best-soccer-game-20261207-1600) bounty. Referral code: mh90zmvx.
+
 An original 2D canvas soccer game for the desktop browser, built from
 plain static files — no libraries, no network requests, no audio files.
 
